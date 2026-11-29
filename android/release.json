@@ -2,13 +2,13 @@
   "schema": 1,
   "product": "horizyn-android",
   "channel": "stable",
-  "version": "1.0.15",
-  "version_code": 21,
+  "version": "1.0.16",
+  "version_code": 22,
   "minimum_sdk": 30,
-  "notes": "修复 1.0.13、1.0.14 打开即闪退",
+  "notes": "发布了 Horizyn for Android 1.0.16 版本",
   "package": {
-    "url": "https://github.com/visual-z/horizyn-releases/releases/download/android-v1.0.15/Horizyn-1.0.15-21.apk",
-    "bytes": 27053973,
-    "sha256": "6d8c2f4af65ed79470e3daad221c236f2f612d9fb4dcdb85c3a5fa506bd9685c"
+    "url": "https://github.com/visual-z/horizyn-releases/releases/download/android-v1.0.16/Horizyn-1.0.16-22.apk",
+    "bytes": 27053952,
+    "sha256": "3000c861760bf980bb53176dba314a3b8dec2528f34e6a8fae122f973cd0752e"
   }
 }
