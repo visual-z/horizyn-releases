@@ -3,15 +3,15 @@
   "product": "horizyn-windows",
   "target": "x86_64-pc-windows-msvc",
   "channel": "stable",
-  "version": "1.0.15",
-  "build": 21,
+  "version": "1.0.16",
+  "build": 22,
   "minimum_windows_build": 17763,
-  "notes": "发布了 Horizyn for Windows 1.0.15 版本",
+  "notes": "发布了 Horizyn for Windows 1.0.16 版本",
   "package": {
     "format": "portable-zip",
-    "url": "https://github.com/visual-z/horizyn-releases/releases/download/windows-v1.0.15/horizyn-update-21-x64.zip",
-    "bytes": 95427528,
-    "sha256": "edad9d7db234f20eb0ddf5b4f27b84d91535465c417cedd5445cdd7fd93f4456",
-    "signature": "untrusted comment: signature from minisign secret key\nRUQmQV3gKyybnkKoJqBntsbUy1zc7hjulnfCncwfogcpyK/ArqSb/BkCn0xfHvriPHFZ8yxqp5FGx7LrVBdUiQl1CqU4lRaEugY=\ntrusted comment: timestamp:1795952981\tfile:horizyn-update-21-x64.zip\thashed\nkM/LFnvLHkE/nBPOKWCwhs+bWW1AIMCPwrLSXZSkIDpu2YC1TFUpXcze5fcsCoxl6G7pwL5TMV2/7OZ+3q35AA==\n"
+    "url": "https://github.com/visual-z/horizyn-releases/releases/download/windows-v1.0.16/horizyn-update-22-x64.zip",
+    "bytes": 95462856,
+    "sha256": "47da1c4342f8640f2eafee3919b953700aae2262040cabef09839d03140b37fe",
+    "signature": "untrusted comment: signature from minisign secret key\nRUQmQV3gKyybng1o2EnsM/9ra7kMTR4ds/BMaPZ/vXbWBMBqTVdb8nIeN/fQMI/Ij0zFmU7NlIzjciYNGVyuzQf8pGeAF2WvzQE=\ntrusted comment: timestamp:1796030155\tfile:horizyn-update-22-x64.zip\thashed\nDXpxnNsvIDqx46p0UQvgTySmIaeGoXMyRarEqriZC9q8HIwsyqFKQzdffIcqZboaUP5CeqOPGhXGCTJtmcvVAQ==\n"
   }
 }
