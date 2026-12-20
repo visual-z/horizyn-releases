@@ -1,6 +1,6 @@
 cask "horizyn" do
-  version "1.1.9"
-  sha256 "6135c4c2f0edb4fe13715dbaf0ef05adee3a6565567fe2456714e7d574aaf186"
+  version "1.1.10"
+  sha256 "b8b2354cb76b75c772e8334d57f421cab8dedbd6e68c1141f8497aa66e3d1180"
 
   url "https://github.com/visual-z/horizyn-releases/releases/download/v#{version}/Horizyn-#{version}-arm64.dmg"
   name "Horizyn"
